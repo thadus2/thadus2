@@ -1,4 +1,4 @@
-# Hi, I'm Seunghun Park 👋
+# Hi, I'm Seunghoon Park 👋
 
 **Backend Developer · Java & Spring Boot**
 
